@@ -1,0 +1,55 @@
+/* 2. BASE — reset, focus visible, états interactifs, animations */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  padding-bottom: 4rem;
+}
+
+[hidden] { display: none !important; }
+
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Mode rappel actif : flou pinyin / traduction (fiche + histoire), révélé au clic */
+body.hide-pinyin .pinyin,
+body.hide-meaning .meaning, body.hide-meaning .meaning-en, body.hide-meaning .mnemonic,
+.story-section.blur-story-py .story-py,
+.story-section.blur-story-fr .story-fr { filter: blur(5px); user-select: none; cursor: pointer; }
+
+body.hide-pinyin .pinyin.is-revealed,
+body.hide-meaning .meaning.is-revealed, body.hide-meaning .meaning-en.is-revealed, body.hide-meaning .mnemonic.is-revealed,
+.story-section.blur-story-py .story-py.is-revealed,
+.story-section.blur-story-fr .story-fr.is-revealed { filter: none; }
+
+.quiz-ans {
+  filter: blur(4px);
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+.quiz-ans.is-revealed { filter: none; }
+
+@keyframes popIn {
+  from { opacity: 0; transform: translateY(4px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes fadeInBackdrop {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes modalSlideUp {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

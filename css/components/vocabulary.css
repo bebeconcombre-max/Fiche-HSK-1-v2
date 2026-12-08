@@ -1,0 +1,224 @@
+/* Vocabulaire — sections de catégorie, cartes, exemples, caractères cliquables */
+.cat-pronoun { --cat: var(--pronoun); --cat-bg: var(--pronoun-bg); --cat-border: var(--pronoun-border); --cat-dark: var(--pronoun-dark); }
+.cat-number  { --cat: var(--number);  --cat-bg: var(--number-bg);  --cat-border: var(--number-border);  --cat-dark: var(--number-dark); }
+.cat-adverb  { --cat: var(--adverb);  --cat-bg: var(--adverb-bg);  --cat-border: var(--adverb-border);  --cat-dark: var(--adverb-dark); }
+.cat-noun    { --cat: var(--noun);    --cat-bg: var(--noun-bg);    --cat-border: var(--noun-border);    --cat-dark: var(--noun-dark); }
+.cat-verb    { --cat: var(--verb);    --cat-bg: var(--verb-bg);    --cat-border: var(--verb-border);    --cat-dark: var(--verb-dark); }
+.cat-adj     { --cat: var(--adj);     --cat-bg: var(--adj-bg);     --cat-border: var(--adj-border);     --cat-dark: var(--adj-dark); }
+
+.category-section {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  margin-bottom: 2rem;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.category-header {
+  padding: 1rem 1.4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  background: var(--cat-bg);
+  color: var(--cat);
+}
+
+.category-header h2 {
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.badge-count {
+  font-size: 0.8rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-weight: 700;
+  background: var(--cat);
+  color: white;
+}
+
+.logic-note {
+  padding: 0.8rem 1.4rem;
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--border);
+  background: #fafafa;
+}
+
+.sub-group-title {
+  padding: 0.6rem 1.4rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  border-top: 1px solid var(--border);
+}
+
+.words-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+  gap: 0.85rem;
+  padding: 1.2rem;
+}
+
+.word-card {
+  border: 1.5px solid var(--border);
+  border-top: 3px solid var(--cat);
+  border-radius: 10px;
+  padding: 0.85rem;
+  background: white;
+  position: relative;
+  transition: transform 0.15s, box-shadow 0.15s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.word-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.07);
+}
+
+.word-card.learned {
+  opacity: 0.55;
+  background: #f8fafc;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.3rem;
+}
+
+.word-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted);
+  background: #f1f5f9;
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+}
+
+.check-learned {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+  accent-color: #059669;
+}
+
+.hanzi {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.25;
+  margin: 0.15rem 0;
+}
+
+.pinyin {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 0.35rem;
+}
+
+.meaning {
+  font-size: 0.9rem;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.meaning-en {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.mnemonic {
+  margin-top: 0.55rem;
+  padding-top: 0.45rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.78rem;
+  color: #334155;
+}
+
+.cat-examples-box {
+  margin: 1rem 1.4rem;
+  padding: 1rem 1.2rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--cat-bg);
+  border-color: var(--cat-border);
+  color: var(--cat-dark);
+}
+.cat-examples-box h3 {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+  color: var(--cat);
+}
+.cat-examples-box ul {
+  list-style: none;
+  margin-left: 0.2rem;
+  font-size: 0.92rem;
+}
+.cat-examples-box li {
+  margin-bottom: 0.45rem;
+}
+.cat-examples-box li.ex-hit {
+  background: rgba(250, 204, 21, 0.38);
+  border-radius: 6px;
+  padding: 0.15rem 0.4rem;
+  margin-left: -0.4rem;
+}
+.ex-num-label {
+  font-weight: 700;
+  margin-right: 0.35rem;
+}
+.ex-zh-bold {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.empty-unlearned-msg {
+  background: #ecfdf5;
+  border: 1.5px solid #6ee7b7;
+  color: #065f46;
+  padding: 1.4rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 1.8rem;
+  font-weight: 600;
+}
+
+/* Caractères cliquables des cartes de vocabulaire (boutons) */
+.vocab-char {
+  background: none;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+  position: relative;
+}
+.vocab-char:hover {
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.18);
+  z-index: 2;
+}
+.vocab-char::after {
+  content: '';
+  position: absolute;
+  bottom: 1px;
+  left: 20%;
+  right: 20%;
+  height: 2px;
+  background: currentColor;
+  opacity: 0.35;
+  border-radius: 2px;
+}

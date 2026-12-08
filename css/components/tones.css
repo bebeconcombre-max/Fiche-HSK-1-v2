@@ -1,0 +1,47 @@
+/* Surlignage des tons dans le vocabulaire */
+.tone-char {
+  display: inline-block;
+  padding: 0 4px;
+  margin: 0 1px;
+  border-radius: 6px;
+  line-height: 1.2;
+}
+.tone-1 { background-color: var(--tone-1); color: var(--tone-1-fg); } /* 1er ton : bleu */
+.tone-2 { background-color: var(--tone-2); color: var(--tone-2-fg); } /* 2e ton : vert */
+.tone-3 { background-color: var(--tone-3); color: var(--tone-3-fg); } /* 3e ton : rouge */
+.tone-4 { background-color: var(--tone-4); color: var(--tone-4-fg); } /* 4e ton : jaune */
+.tone-5 { background-color: transparent; color: inherit; } /* 5e ton (neutre) : sans surlignage */
+
+.tone-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+.tone-legend-hint {
+  width: 100%;
+  text-align: center;
+  font-size: 0.82rem;
+  color: #475569;
+  margin-bottom: 0.2rem;
+}
+.tone-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+.tone-dot {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  border-radius: 5px;
+  font-weight: 700;
+}

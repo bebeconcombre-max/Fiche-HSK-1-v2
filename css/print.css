@@ -1,0 +1,5 @@
+@media print {
+  .toolbar, .check-learned { display: none !important; }
+  .word-card { break-inside: avoid; }
+  body { background: white; }
+}

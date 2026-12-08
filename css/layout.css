@@ -1,0 +1,40 @@
+/* 3. STRUCTURE — en-tête, conteneur, progression */
+header {
+  background: var(--gradient-brand);
+  color: white;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 1.9rem;
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.02em;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 1.5rem auto;
+  padding: 0 1.2rem;
+}
+
+.progress-wrap {
+  max-width: 500px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  height: 12px;
+  overflow: hidden;
+}
+.progress-bar {
+  height: 100%;
+  background: #fde047;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+.progress-text {
+  font-size: 0.82rem;
+  margin-top: 0.35rem;
+  font-weight: 600;
+}
