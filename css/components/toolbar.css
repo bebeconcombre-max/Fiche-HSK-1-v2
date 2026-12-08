@@ -1,0 +1,61 @@
+/* Barre d'outils — recherche, filtres, bascules */
+.toolbar {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  padding: 0.9rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.segmented {
+  display: inline-flex;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  gap: 3px;
+}
+.segmented .btn {
+  border: none;
+  border-radius: 7px;
+}
+
+.search-box {
+  padding: 0.5rem 0.9rem;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  min-width: 240px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.search-box:focus { border-color: var(--primary); }
+
+.btn {
+  padding: 0.5rem 0.9rem;
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+.btn:hover { background: #e2e8f0; }
+.btn.active {
+  background: repeating-linear-gradient(45deg, #fee2e2, #fee2e2 6px, #fecaca 6px, #fecaca 12px) !important;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .toolbar { position: static; }
+  .search-box { min-width: 0; flex: 1 1 100%; }
+}

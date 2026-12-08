@@ -1,0 +1,11 @@
+{
+  "name": "hsk-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fiche de révision intelligente — HSK 1 (150 mots)",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node --test tests/characters.test.mjs"
+  }
+}

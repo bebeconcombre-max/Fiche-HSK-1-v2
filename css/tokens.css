@@ -1,0 +1,30 @@
+/* 1. TOKENS — couleurs, tons, dégradé de marque */
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --primary: #dc2626;
+
+  --gradient-brand: linear-gradient(135deg, #991b1b, #dc2626 55%, #b45309);
+
+  --tone-1: #dbeafe; --tone-1-fg: #1e3a8a;
+  --tone-2: #dcfce7; --tone-2-fg: #14532d;
+  --tone-3: #fee2e2; --tone-3-fg: #7f1d1d;
+  --tone-4: #fef08a; --tone-4-fg: #713f12;
+
+  --stroke-box-size: 176px;
+
+  --callout-info-bg: #eff6ff;
+  --callout-info-border: #bfdbfe;
+  --callout-info-fg: #1e3a8a;
+  --callout-info-title: #1e40af;
+
+  --pronoun: #2563eb;   --pronoun-bg: #eff6ff; --pronoun-border: #bfdbfe; --pronoun-dark: #1e3a8a;
+  --number: #059669;    --number-bg: #ecfdf5;  --number-border: #a7f3d0;  --number-dark: #064e3b;
+  --adverb: #7c3aed;    --adverb-bg: #f5f3ff;  --adverb-border: #ddd6fe;  --adverb-dark: #4c1d95;
+  --noun: #0284c7;      --noun-bg: #f0f9ff;    --noun-border: #bae6fd;    --noun-dark: #0c4a6e;
+  --verb: #ea580c;      --verb-bg: #fff7ed;    --verb-border: #fed7aa;    --verb-dark: #7c2d12;
+  --adj: #db2777;       --adj-bg: #fdf2f8;     --adj-border: #fbcfe8;     --adj-dark: #831843;
+}
